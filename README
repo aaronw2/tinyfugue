@@ -1,4 +1,16 @@
 
+                       THIS REPOSITORY HAS MOVED
+
+  TinyFugue is now developed together with QtFugue, the same program in a
+  window, in one repository that builds either or both:
+
+      https://github.com/aaronw2/qtfugue
+
+  To build tf, the terminal program, from there:  ./build.sh --text
+  What is here still works, but new features and fixes go there.
+
+=======
+
   TinyFugue is Copyright (C) 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2002, 2003, 2004, 2005, 2006-2007 Ken Keys.
 
   TF uses the PCRE2 library for regular expressions, which is
